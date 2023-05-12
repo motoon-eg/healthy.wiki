@@ -13,4 +13,4 @@
 -- | [Concurrency] Grand Central Dispatch - Modern concurrency
 -- | Continuous Integration & Delivery
 -- | Design patterns 
--- | KMM | ...
+-- | KMM | ⏳
