@@ -1,7 +1,7 @@
 ### Table of content
 
 -- | Description | External Mentor
--- | -- | --
+:--: | -- | :--:
 -- | Version control & Git basics  
 -- | [Tools] Debugging - Proxyman - SwiftLint
 -- | Crashlytics - Analytics 
