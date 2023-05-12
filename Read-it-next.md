@@ -1,5 +1,5 @@
 ### Weekly reading list 
-##### Slack __#read-it-next__
+##### Slack ___#read-it-next___
 
   | Next |
 -- | --
