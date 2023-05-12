@@ -7,4 +7,4 @@
 - Additional Resources: 
   - [What is .gitkeep? How to Track and Push Empty Folders in Git](https://www.freecodecamp.org/news/what-is-gitkeep/)
   - [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
-  - [[How to remove files from git staging area?](https://stackoverflow.com/questions/19730565/how-to-remove-files-from-git-staging-area)]
+  - [How to remove files from git staging area?](https://stackoverflow.com/questions/19730565/how-to-remove-files-from-git-staging-area)
