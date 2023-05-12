@@ -1,7 +1,5 @@
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-b58b7675-7fff-2735-38ab-82b2145bbd7c"><div dir="ltr" style="margin-left:0pt;" align="left">
-
-  | Next
--- | -- 
+  | Next |
+-- | --
 Week 0 |  
 Week 1 | [The Basics](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics)
        | [Basic Operators](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/basicoperators)
