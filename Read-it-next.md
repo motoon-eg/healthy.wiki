@@ -1,4 +1,5 @@
-Weekly reading list - Discussion should be added in Slack __#read-it-next__
+### Weekly reading list 
+##### Slack __#read-it-next__
 
   | Next |
 -- | --
