@@ -1,3 +1,5 @@
+Weekly reading list - Discussion should be added in Slack `#read-it-next`
+
   | Next |
 -- | --
 Week 0 |  
