@@ -1,5 +1,5 @@
 ### Weekly reading list 
-##### _🪢 Slack_ __#read-it-next__
+##### _🪢 Slack_ __[#read-it-next](https://motooniosteam.slack.com/archives/C057CKQ4T0D)__
 
   | Next |
 -- | --
