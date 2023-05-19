@@ -12,7 +12,7 @@
 #### Week 1
 - ⭐️ Star of the week: N/A
 - 🎯 Question of the week: [A-Fawzyy](https://github.com/A-Fawzyy)
-- 📮 YouTube Session: https://www.youtube.com/live/kvyd7tL3M_I
+- 📮 Session: (YouTube)[https://www.youtube.com/live/kvyd7tL3M_I]
 - Additional Resources: 
   - [Man-in-the-middle (MITM) Attacks](https://www.javatpoint.com/cyber-security-mitm-attacks)
   - [Man-in-the-middle attack](https://en.wikipedia.org/wiki/Man-in-the-middle_attack)
