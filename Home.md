@@ -13,6 +13,11 @@
 - ⭐️ Star of the week: N/A
 - 🎯 Question of the week: [A-Fawzyy](https://github.com/A-Fawzyy)
 - 📮 Session: (YouTube)[https://www.youtube.com/live/kvyd7tL3M_I]
+- Next week reading list:
+  - [The Basics](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics)
+  - [Basic Operators](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/basicoperators)
+  - [Swift Style Guide](https://google.github.io/swift/)
+  - [Kodeco Swift Style Guide](https://github.com/kodecocodes/swift-style-guide)
 - Additional Resources: 
   - [Man-in-the-middle (MITM) Attacks](https://www.javatpoint.com/cyber-security-mitm-attacks)
   - [Man-in-the-middle attack](https://en.wikipedia.org/wiki/Man-in-the-middle_attack)
