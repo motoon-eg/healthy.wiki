@@ -9,7 +9,7 @@
   - [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
   - [How to remove files from git staging area?](https://stackoverflow.com/questions/19730565/how-to-remove-files-from-git-staging-area)
 
-#### Week 1
+#### Week 2
 - ⭐️ Star of the week: N/A
 - 🎯 Question of the week: [A-Fawzyy](https://github.com/A-Fawzyy)
 - 📮 Session: (YouTube)[https://www.youtube.com/live/kvyd7tL3M_I]
