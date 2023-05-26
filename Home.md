@@ -37,3 +37,5 @@
   - [Swift Changelog](https://github.com/apple/swift/blob/main/CHANGELOG.md)
   - [Error Handling: Silent Bullets](https://blog.ahmedramy.me/error-handling-silent-bullets)
   - [Error Handling: Loggings](https://blog.ahmedramy.me/error-handling-loggings)
+  - [Auto Layout Guide - Stack Views](https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/LayoutUsingStackViews.html)
+  - [Xcodebuild Action](https://github.com/marketplace/actions/xcodebuild-action)
