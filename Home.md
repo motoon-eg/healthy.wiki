@@ -12,7 +12,7 @@
 #### Week 2
 - ⭐️ Star of the week: N/A
 - 🎯 Question of the week: [A-Fawzyy](https://github.com/A-Fawzyy)
-- 📮 Session: (YouTube)[https://www.youtube.com/live/kvyd7tL3M_I]
+- 📮 Session: [YouTube](https://www.youtube.com/live/kvyd7tL3M_I)
 - Next week reading list:
   - [The Basics](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics)
   - [Basic Operators](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/basicoperators)
@@ -28,7 +28,7 @@
 #### Week 3
 - ⭐️ Star of the week: N/A
 - 🎯 Question of the week: N/A
-- 📮 Session: (YouTube)[https://youtube.com/live/jXnCvRtTnEA]
+- 📮 Session: [YouTube](https://youtube.com/live/jXnCvRtTnEA)
 - Next week reading list:
   - [Strings and Characters](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/stringsandcharacters)
   - [Collection Types](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/collectiontypes)
