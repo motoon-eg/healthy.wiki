@@ -24,3 +24,16 @@
   - [GitMoji](https://gitmoji.dev)
   - Tools: [GitFork](https://git-fork.com) - [Proxyman](https://docs.proxyman.io/)
   - [GitHub + Slack Integration](https://github.com/integrations/slack)
+
+#### Week 3
+- ⭐️ Star of the week: N/A
+- 🎯 Question of the week: N/A
+- 📮 Session: (YouTube)[https://youtube.com/live/jXnCvRtTnEA]
+- Next week reading list:
+  - [Strings and Characters](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/stringsandcharacters)
+  - [Collection Types](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/collectiontypes)
+  - [Swift API Design Guide](https://www.swift.org/documentation/api-design-guidelines/)
+- Additional Resources: 
+  - [Swift Changelog](https://github.com/apple/swift/blob/main/CHANGELOG.md)
+  - [Error Handling: Silent Bullets](https://blog.ahmedramy.me/error-handling-silent-bullets)
+  - [Error Handling: Loggings](https://blog.ahmedramy.me/error-handling-loggings)
