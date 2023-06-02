@@ -59,3 +59,4 @@
   - [How to check your program state using precondition](https://www.hackingwithswift.com/example-code/language/how-to-check-your-program-state-using-precondition)
   - [Build settings reference](https://developer.apple.com/documentation/xcode/build-settings-reference)
   - [Hashable](https://developer.apple.com/documentation/swift/hashable)
+  - [Dependency Injection Playlist](https://www.youtube.com/watch?v=lx3-KDRORyo&list=PLQ_uTU3EyV1TsXYHGaB11Y4-owo5sHQwY&ab_channel=IslomBabaev)
