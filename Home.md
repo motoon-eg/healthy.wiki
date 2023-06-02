@@ -10,7 +10,8 @@
   - [How to remove files from git staging area?](https://stackoverflow.com/questions/19730565/how-to-remove-files-from-git-staging-area)
 
 #### Week 2
-- ⭐️ Star of the week: N/A
+- 🌟 Featuring: [Ahmed Yasser](https://www.linkedin.com/in/ahmdyasser) - [Omar Radwan](https://www.linkedin.com/in/omarradwan1)
+- 🎖️ Star of the week: N/A
 - 🎯 Question of the week: [A-Fawzyy](https://github.com/A-Fawzyy)
 - 📮 Session: [YouTube](https://www.youtube.com/live/kvyd7tL3M_I)
 - Next week reading list:
@@ -26,7 +27,8 @@
   - [GitHub + Slack Integration](https://github.com/integrations/slack)
 
 #### Week 3
-- ⭐️ Star of the week: N/A
+- 🌟 Featuring: [Ahmed Ramy](https://www.linkedin.com/in/aramy23)
+- 🎖️ Star of the week: N/A
 - 🎯 Question of the week: N/A
 - 📮 Session: [YouTube](https://youtube.com/live/jXnCvRtTnEA)
 - Next week reading list:
@@ -39,3 +41,21 @@
   - [Error Handling: Loggings](https://blog.ahmedramy.me/error-handling-loggings)
   - [Auto Layout Guide - Stack Views](https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/LayoutUsingStackViews.html)
   - [Xcodebuild Action](https://github.com/marketplace/actions/xcodebuild-action)
+
+#### Week 4
+- 🌟 Featuring: [Tarek Sabry](https://www.linkedin.com/in/tarek-sabry-846514147)
+- 🎖️ Star of the week: N/A
+- 🎯 Question of the week: Mohamed Nagih - Swift Copy-on-Write
+- 📮 Session: [YouTube](https://youtube.com/live/hlCjqN6sLFQ)
+- Next week's reading list:
+  - [Functions](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/functions)
+  - [Closures](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/closures)
+  - [Enumerations](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/enumerations)
+  - [Structures and Classes](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/classesandstructures)
+
+- Additional Resources: 
+  - [Factory](https://github.com/hmlongco/Factory)
+  - [Understanding Swift Copy-on-Write mechanisms](https://medium.com/@lucianoalmeida1/understanding-swift-copy-on-write-mechanisms-52ac31d68f2f)
+  - [How to check your program state using precondition](https://www.hackingwithswift.com/example-code/language/how-to-check-your-program-state-using-precondition)
+  - [Build settings reference](https://developer.apple.com/documentation/xcode/build-settings-reference)
+  - [Hashable](https://developer.apple.com/documentation/swift/hashable)
