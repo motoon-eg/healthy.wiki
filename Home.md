@@ -48,10 +48,10 @@
 - 🎯 Question of the week: Mohamed Nagih - Swift Copy-on-Write
 - 📮 Session: [YouTube](https://youtube.com/live/hlCjqN6sLFQ)
 - Next week's reading list:
+  - [Control Flow](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/controlflow)
   - [Functions](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/functions)
   - [Closures](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/closures)
   - [Enumerations](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/enumerations)
-  - [Structures and Classes](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/classesandstructures)
 
 - Additional Resources: 
   - [Factory](https://github.com/hmlongco/Factory)
