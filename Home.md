@@ -60,3 +60,18 @@
   - [Build settings reference](https://developer.apple.com/documentation/xcode/build-settings-reference)
   - [Hashable](https://developer.apple.com/documentation/swift/hashable)
   - [Dependency Injection Playlist](https://www.youtube.com/watch?v=lx3-KDRORyo&list=PLQ_uTU3EyV1TsXYHGaB11Y4-owo5sHQwY&ab_channel=IslomBabaev)
+
+
+#### Week 5
+- 🌟 Featuring: [Karim Ebrahem](https://www.linkedin.com/in/karimebrahem)
+- 🎖️ Star of the week: [Doaa Jayyab](https://github.com/djayyab) - [Esraa Khaled](https://github.com/esraakhaled)
+- 🎯 Question of the week: N/A
+- 📮 Session: [YouTube](https://youtube.com/live/E032uTILkh8)
+- Next week's reading list:
+  - [Structures and Classes](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/classesandstructures)
+  - [Properties](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/properties)
+  - [Methods](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/methods)
+  - [Subscripts](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/subscripts)
+
+- Additional Resources: 
+  - 
