@@ -74,4 +74,15 @@
   - [Subscripts](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/subscripts)
 
 - Additional Resources: 
-  - 
+  - [Instabug - The Benefits of Observability for Mobile App Developers](https://www.instabug.com/blog/the-benefits-of-observability-for-mobile-app-developers)
+  - [Instabug - What is Mobile Application Performance Monitoring](https://www.instabug.com/blog/what-is-application-performance-monitoring)
+  - [new relic - Apdex: Measure user satisfaction](https://docs.newrelic.com/docs/apm/new-relic-apm/apdex/apdex-measure-user-satisfaction)
+  - [Web vitals](https://web.dev/vitals/)
+  - [Android vitals](https://developer.android.com/topic/performance/vitals)
+  - [Get started with Performance Monitoring for Apple platforms](https://firebase.google.com/docs/perf-mon/get-started-ios)
+  - [GitHub - Skeleton View](https://github.com/Juanpe/SkeletonView)
+  - [GitHub - Automated mutation testing for Swift](https://github.com/muter-mutation-testing/muter)
+  - [GitHub - Mobile Security Framework](https://github.com/MobSF/Mobile-Security-Framework-MobSF)
+  - [Observability: Logs vs Traces vs Metrics](https://medium.com/@surfd1001/things-to-know-about-observability-mechanisms-a52876e421c7)
+  - [Xcode Project File Format](http://www.monobjc.net/xcode-project-file-format.html)
+  - [Awesome iOS - A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects](https://github.com/vsouza/awesome-ios)
