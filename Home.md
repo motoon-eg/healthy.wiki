@@ -101,3 +101,6 @@
   - [Ibrahima Ciss - Dynamic navigation in modularised iOS apps - Swift Heroes 2023 The Extra](https://www.youtube.com/watch?v=Ch_J2jVxEeQ&ab_channel=SwiftHeroes) - Recommended by Omar Radwan
   - [The Power of UICollectionView Compositional Layout | Swift | UIKit](https://medium.com/@oradwan037/the-power-of-uicollectionview-compositional-layout-swift-uikit-ec2d817eb15c)
   - [iOS Tutorial: Collection View and Diffable Data Source](https://www.kodeco.com/8241072-ios-tutorial-collection-view-and-diffable-data-source)
+  - [The Coordinator (by. Soroush Khanlou)](https://khanlou.com/2015/01/the-coordinator)
+[Understanding MVVM-C](https://www.linkedin.com/pulse/understanding-mvvm-c-budhabhooshan-patil/?trk=articles_directory)
+  - [How to use the coordinator pattern in iOS apps](https://www.hackingwithswift.com/articles/71/how-to-use-the-coordinator-pattern-in-ios-apps)
