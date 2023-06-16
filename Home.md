@@ -98,6 +98,7 @@
   - [Optional Chaining](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/optionalchaining)
 
 - Additional Resources: 
+  - [Coordinator implemented in the Session - #70](https://github.com/motoon-eg/healthy/pull/70)
   - [Ibrahima Ciss - Dynamic navigation in modularised iOS apps - Swift Heroes 2023 The Extra](https://www.youtube.com/watch?v=Ch_J2jVxEeQ&ab_channel=SwiftHeroes) - Recommended by Omar Radwan
   - [The Power of UICollectionView Compositional Layout | Swift | UIKit](https://medium.com/@oradwan037/the-power-of-uicollectionview-compositional-layout-swift-uikit-ec2d817eb15c)
   - [iOS Tutorial: Collection View and Diffable Data Source](https://www.kodeco.com/8241072-ios-tutorial-collection-view-and-diffable-data-source)
