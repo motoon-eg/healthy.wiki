@@ -61,7 +61,6 @@
   - [Hashable](https://developer.apple.com/documentation/swift/hashable)
   - [Dependency Injection Playlist](https://www.youtube.com/watch?v=lx3-KDRORyo&list=PLQ_uTU3EyV1TsXYHGaB11Y4-owo5sHQwY&ab_channel=IslomBabaev)
 
-
 #### Week 5
 - 🌟 Featuring: [Karim Ebrahem](https://www.linkedin.com/in/karimebrahem)
 - 🎖️ Star of the week: [Doaa Jayyab](https://github.com/djayyab) - [Esraa Khaled](https://github.com/esraakhaled)
@@ -86,3 +85,19 @@
   - [Observability: Logs vs Traces vs Metrics](https://medium.com/@surfd1001/things-to-know-about-observability-mechanisms-a52876e421c7)
   - [Xcode Project File Format](http://www.monobjc.net/xcode-project-file-format.html)
   - [Awesome iOS - A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects](https://github.com/vsouza/awesome-ios)
+
+#### Week 6
+- 🌟 Featuring: [Ahmed Seleem](https://www.linkedin.com/in/ahmed-seleem-0748a214b)
+- 🎖️ Star of the week: [Abdullah Mohamed](https://www.linkedin.com/in/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%85%D8%AD%D9%85%D8%AF-ba7637212/)
+- 🎯 Question of the week: [Ahmed Ibrahim](https://www.linkedin.com/in/ahmed-ibrahim-7b967a145)
+- 📮 Session: [YouTube](https://youtube.com/live/749FymcNTjg)
+- Next week's reading list:
+  - [Inheritance](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/inheritance)
+  - [Initialization](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/initialization)
+  - [Deinitialization](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/deinitialization)
+  - [Optional Chaining](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/optionalchaining)
+
+- Additional Resources: 
+  - [Ibrahima Ciss - Dynamic navigation in modularised iOS apps - Swift Heroes 2023 The Extra](https://www.youtube.com/watch?v=Ch_J2jVxEeQ&ab_channel=SwiftHeroes) - Recommended by Omar Radwan
+  - [The Power of UICollectionView Compositional Layout | Swift | UIKit](https://medium.com/@oradwan037/the-power-of-uicollectionview-compositional-layout-swift-uikit-ec2d817eb15c)
+  - [iOS Tutorial: Collection View and Diffable Data Source](https://www.kodeco.com/8241072-ios-tutorial-collection-view-and-diffable-data-source)
