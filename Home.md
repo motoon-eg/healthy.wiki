@@ -117,6 +117,11 @@
   - [Macros](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/macros)
   - [Type Casting](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/typecasting)
 
+- Next week's design patterns:
+  - [Strategy](https://refactoring.guru/design-patterns/strategy) - [Omar Radwan](https://www.linkedin.com/in/omarradwan1)
+  - [Proxy](https://refactoring.guru/design-patterns/proxy) - [Ahmed Atallah](https://www.linkedin.com/in/dev-ahmed-attalla)
+  - [Singleton](https://refactoring.guru/design-patterns/singleton) - [Abdullah Mohamed](https://www.linkedin.com/in/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%85%D8%AD%D9%85%D8%AF-ba7637212/)
+
 - Additional Resources: 
   - [Swift Design Patterns - Flyweight](https://code.tutsplus.com/courses/swift-design-patterns)
   - [Unit testing Combine-based Swift code](https://www.swiftbysundell.com/articles/unit-testing-combine-based-swift-code/)
