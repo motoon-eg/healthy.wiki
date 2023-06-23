@@ -105,3 +105,19 @@
   - [The Coordinator (by. Soroush Khanlou)](https://khanlou.com/2015/01/the-coordinator)
   - [Understanding MVVM-C](https://www.linkedin.com/pulse/understanding-mvvm-c-budhabhooshan-patil/?trk=articles_directory)
   - [How to use the coordinator pattern in iOS apps](https://www.hackingwithswift.com/articles/71/how-to-use-the-coordinator-pattern-in-ios-apps)
+
+#### Week 7
+- Checkpoint ⛳️
+- 🎖️ Star of the week: N/A
+- 🎯 Question of the week: N/A
+- 📮 Session: [YouTube](https://youtube.com/live/FSDfHVm29-Q)
+- Next week's reading list:
+  - [Error Handling](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/errorhandling)
+  - [Concurrency](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency)
+  - [Macros](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/macros)
+  - [Type Casting](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/typecasting)
+
+- Additional Resources: 
+  - [Swift Design Patterns - Flyweight](https://code.tutsplus.com/courses/swift-design-patterns)
+  - [Unit testing Combine-based Swift code](https://www.swiftbysundell.com/articles/unit-testing-combine-based-swift-code/)
+  - [Debounce / Throttle Demo](https://web.archive.org/web/20220117092326/http://demo.nimius.net/debounce_throttle/)
