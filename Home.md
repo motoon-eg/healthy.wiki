@@ -138,7 +138,7 @@
   - [Extensions](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/extensions)
 
 - Next week's design patterns:
-  - [Adapter](https://refactoring.guru/design-patterns/adapter) - [Mohamed Atallah](https://www.linkedin.com/in/mohamdatallaa
+  - [Adapter](https://refactoring.guru/design-patterns/adapter) - [Mohamed Atallah](https://www.linkedin.com/in/mohamdatallaa)
   - [Factory](https://refactoring.guru/design-patterns/factory-method) & [Abstract Factort](https://refactoring.guru/design-patterns/abstract-factory) - [Amr Hesham](https://www.linkedin.com/in/amrel-fiqi)
   - [Command](https://refactoring.guru/design-patterns/command) - [Hassan Ali](https://www.linkedin.com/in/hassan-ali-50a197131)
 
