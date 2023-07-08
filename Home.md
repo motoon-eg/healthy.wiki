@@ -112,10 +112,7 @@
 - 🎯 Question of the week: N/A
 - 📮 Session: [YouTube](https://youtube.com/live/FSDfHVm29-Q)
 - Next week's reading list:
-  - [Error Handling](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/errorhandling)
-  - [Concurrency](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency)
-  - [Macros](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/macros)
-  - [Type Casting](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/typecasting)
+  - N/A
 
 - Next week's design patterns:
   - [Strategy](https://refactoring.guru/design-patterns/strategy) - [Omar Radwan](https://www.linkedin.com/in/omarradwan1)
@@ -126,3 +123,25 @@
   - [Swift Design Patterns - Flyweight](https://code.tutsplus.com/courses/swift-design-patterns)
   - [Unit testing Combine-based Swift code](https://www.swiftbysundell.com/articles/unit-testing-combine-based-swift-code/)
   - [Debounce / Throttle Demo](https://web.archive.org/web/20220117092326/http://demo.nimius.net/debounce_throttle/)
+
+#### Week 8
+- 🌟 Featuring: [Mohamed Elnaggar](https://www.linkedin.com/in/moelnaggar14)
+- 🎖️ Star of the week: N/A
+- 🎯 Question of the week: N/A
+- 📮 Session: [YouTube](https://youtube.com/live/QatrIlW9N5o)
+- Next week's reading list:
+  - [Error Handling](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/errorhandling)
+  - [Concurrency](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency)
+  - [Macros](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/macros)
+  - [Type Casting](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/typecasting)
+  - [Nested Types](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/nestedtypes)
+  - [Extensions](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/extensions)
+
+- Next week's design patterns:
+  - [Adapter](https://refactoring.guru/design-patterns/adapter) - [Mohamed Atallah](https://www.linkedin.com/in/mohamdatallaa
+  - [Factory](https://refactoring.guru/design-patterns/factory-method) & [Abstract Factort](https://refactoring.guru/design-patterns/abstract-factory) - [Amr Hesham](https://www.linkedin.com/in/amrel-fiqi)
+  - [Command](https://refactoring.guru/design-patterns/command) - [Hassan Ali](https://www.linkedin.com/in/hassan-ali-50a197131)
+
+- Additional Resources: 
+  - [cocoapods-keys](https://github.com/orta/cocoapods-keys)
+  - [arkana](https://github.com/rogerluan/arkana)
