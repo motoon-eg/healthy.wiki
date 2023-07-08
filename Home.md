@@ -145,3 +145,4 @@
 - Additional Resources: 
   - [cocoapods-keys](https://github.com/orta/cocoapods-keys)
   - [arkana](https://github.com/rogerluan/arkana)
+  - Discussed networking layer pull request: [#88](https://github.com/motoon-eg/healthy/pull/88)
