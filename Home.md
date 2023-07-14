@@ -116,11 +116,14 @@
 
 - Next week's design patterns:
   - [Strategy](https://refactoring.guru/design-patterns/strategy) - [Omar Radwan](https://www.linkedin.com/in/omarradwan1)
+    - [gist](https://gist.github.com/oradwanomar/73407ff88c36e21dce7a30866b9d7594)
+    - [gist](https://gist.github.com/oradwanomar/1891e55a50997d4ba06975cc33ab614a)
   - [Proxy](https://refactoring.guru/design-patterns/proxy) - [Ahmed Atallah](https://www.linkedin.com/in/dev-ahmed-attalla)
-  - [Singleton](https://refactoring.guru/design-patterns/singleton) - [Abdullah Mohamed](https://www.linkedin.com/in/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%85%D8%AD%D9%85%D8%AF-ba7637212/)
-
+    - [gist](https://gist.github.com/Ahattalla/d5b53dd2b5d1bafaff5cf26bc83fd609)  
+- [Singleton](https://refactoring.guru/design-patterns/singleton) - [Abdullah Mohamed](https://www.linkedin.com/in/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%85%D8%AD%D9%85%D8%AF-ba7637212/)
+    - [gist](https://gist.github.com/abdallah-7698/117103263d1677ff9a654cb34bd68e67)
 - Additional Resources: 
-  - [Swift Design Patterns - Flyweight](https://code.tutsplus.com/courses/swift-design-patterns)
+  - [Swift Design Patterns - Flyweight](https://code.tutsplus.com/courses/swift-design-patterns) 
   - [Unit testing Combine-based Swift code](https://www.swiftbysundell.com/articles/unit-testing-combine-based-swift-code/)
   - [Debounce / Throttle Demo](https://web.archive.org/web/20220117092326/http://demo.nimius.net/debounce_throttle/)
 
