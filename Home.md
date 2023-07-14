@@ -132,13 +132,8 @@
 - Next week's reading list:
   - [Error Handling](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/errorhandling)
   - [Concurrency](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency)
-  - [Macros](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/macros)
-  - [Type Casting](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/typecasting)
-  - [Nested Types](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/nestedtypes)
-  - [Extensions](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/extensions)
 
 - Next week's design patterns:
-  - [Adapter](https://refactoring.guru/design-patterns/adapter) - [Mohamed Atallah](https://www.linkedin.com/in/mohamdatallaa)
   - [Factory](https://refactoring.guru/design-patterns/factory-method) & [Abstract Factort](https://refactoring.guru/design-patterns/abstract-factory) - [Amr Hesham](https://www.linkedin.com/in/amrel-fiqi)
   - [Command](https://refactoring.guru/design-patterns/command) - [Hassan Ali](https://www.linkedin.com/in/hassan-ali-50a197131)
 
@@ -146,3 +141,25 @@
   - [cocoapods-keys](https://github.com/orta/cocoapods-keys)
   - [arkana](https://github.com/rogerluan/arkana)
   - Discussed networking layer pull request: [#88](https://github.com/motoon-eg/healthy/pull/88)
+
+#### Week 9
+- 🌟 Featuring: [Marko Nazmy](https://www.linkedin.com/in/marko-nazmy-armya)
+- 🎖️ Star of the week: N/A
+- 🎯 Question of the week: N/A
+- 📮 Session: [YouTube](https://www.youtube.com/live/fL7Y4Y2s5b4)
+- Next week's reading list:
+  - [Macros](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/macros)
+  - [Type Casting](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/typecasting)
+  - [Nested Types](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/nestedtypes)
+  - [Extensions](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/extensions)
+  - [Protocols](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/protocols)
+  - [Generics](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/generics)
+
+- Next week's design patterns:
+  - [Adapter](https://refactoring.guru/design-patterns/adapter) - [Mohamed Atallah](https://www.linkedin.com/in/mohamdatallaa)
+  - [Observer](https://refactoring.guru/design-patterns/observer) - [Ibrahim Hamed]()
+  - [State](https://refactoring.guru/design-patterns/state) - [Ahmed Nagy]()
+  - [Builder](https://refactoring.guru/design-patterns/builder) - [Ahmed Nasr]()
+
+- Additional Resources: 
+  - N/A
