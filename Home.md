@@ -120,7 +120,7 @@
     - [gist](https://gist.github.com/oradwanomar/1891e55a50997d4ba06975cc33ab614a)
   - [Proxy](https://refactoring.guru/design-patterns/proxy) - [Ahmed Atallah](https://www.linkedin.com/in/dev-ahmed-attalla)
     - [gist](https://gist.github.com/Ahattalla/d5b53dd2b5d1bafaff5cf26bc83fd609)  
-- [Singleton](https://refactoring.guru/design-patterns/singleton) - [Abdullah Mohamed](https://www.linkedin.com/in/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%85%D8%AD%D9%85%D8%AF-ba7637212/)
+  - [Singleton](https://refactoring.guru/design-patterns/singleton) - [Abdullah Mohamed](https://www.linkedin.com/in/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%85%D8%AD%D9%85%D8%AF-ba7637212/)
     - [gist](https://gist.github.com/abdallah-7698/117103263d1677ff9a654cb34bd68e67)
 - Additional Resources: 
   - [Swift Design Patterns - Flyweight](https://code.tutsplus.com/courses/swift-design-patterns) 
