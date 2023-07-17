@@ -138,7 +138,9 @@
 
 - Next week's design patterns:
   - [Factory](https://refactoring.guru/design-patterns/factory-method) & [Abstract Factort](https://refactoring.guru/design-patterns/abstract-factory) - [Amr Hesham](https://www.linkedin.com/in/amrel-fiqi)
+
   - [Command](https://refactoring.guru/design-patterns/command) - [Hassan Ali](https://www.linkedin.com/in/hassan-ali-50a197131)
+    - [gist](https://gist.github.com/HassanAli9/b618a1c37fa6818df0ac882cc922f45c)
 
 - Additional Resources: 
   - [cocoapods-keys](https://github.com/orta/cocoapods-keys)
