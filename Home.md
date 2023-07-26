@@ -159,6 +159,7 @@
   - [Extensions](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/extensions)
   - [Protocols](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/protocols)
   - [Generics](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/generics)
+  - [Opaque and Boxed Types](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/opaquetypes)
 
 - Next week's design patterns:
   - [Adapter](https://refactoring.guru/design-patterns/adapter) - [Mohamed Atallah](https://www.linkedin.com/in/mohamdatallaa)
@@ -167,4 +168,18 @@
   - [Builder](https://refactoring.guru/design-patterns/builder) - [Ahmed Nasr]()
 
 - Additional Resources: 
-  - N/A
+  - [Some keyword in Swift: Opaque types explained with code examples](https://www.avanderlee.com/swift/some-opaque-types)
+  - [Sequence.swift](https://github.com/apple/swift/blob/main/stdlib/public/core/Sequence.swift)
+  - [Dictionary.swift](https://github.com/apple/swift/blob/main/stdlib/public/core/Dictionary.swift)
+  - [Weak vs Strong IBOutlets](https://forums.kodeco.com/t/weak-vs-strong-iboutlets/114950)
+
+#### Week 10
+- 🌟 Featuring: N/A
+- 🎖️ Star of the week: N/A
+- 🎯 Question of the week: N/A
+- 📮 Session: [YouTube]()
+- Next week's reading list:
+  - [Automatic Reference Counting](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/automaticreferencecounting)
+  - [Memory Safety](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/memorysafety)
+  - [Access Control](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/accesscontrol)
+  - [Advanced Operators](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/advancedoperators)
