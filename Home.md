@@ -176,10 +176,14 @@
 #### Week 10
 - 🌟 Featuring: N/A
 - 🎖️ Star of the week: N/A
-- 🎯 Question of the week: N/A
-- 📮 Session: [YouTube]()
+- 🎯 Question of the week: [Omar Radwan](https://www.linkedin.com/in/omarradwan1) - What is the difference between `StateObject` & `ObservableObject`?
+- 📮 Session: [YouTube](https://www.youtube.com/watch?v=CzL_u8oGzCY)
 - Next week's reading list:
   - [Automatic Reference Counting](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/automaticreferencecounting)
   - [Memory Safety](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/memorysafety)
   - [Access Control](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/accesscontrol)
   - [Advanced Operators](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/advancedoperators)
+
+- Additional Resources: 
+  - [Identifiable](https://developer.apple.com/documentation/swift/identifiable)
+  - [UIHostingController](https://developer.apple.com/documentation/swiftui/uihostingcontroller)
