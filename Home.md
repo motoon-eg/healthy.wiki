@@ -11,7 +11,6 @@
 
 #### Week 2
 - 🌟 Featuring: [Ahmed Yasser](https://www.linkedin.com/in/ahmdyasser) - [Omar Radwan](https://www.linkedin.com/in/omarradwan1)
-- 🎖️ Star of the week: N/A
 - 🎯 Question of the week: [A-Fawzyy](https://github.com/A-Fawzyy)
 - 📮 Session: [YouTube](https://www.youtube.com/live/kvyd7tL3M_I)
 - Next week reading list:
@@ -28,8 +27,6 @@
 
 #### Week 3
 - 🌟 Featuring: [Ahmed Ramy](https://www.linkedin.com/in/aramy23)
-- 🎖️ Star of the week: N/A
-- 🎯 Question of the week: N/A
 - 📮 Session: [YouTube](https://youtube.com/live/jXnCvRtTnEA)
 - Next week reading list:
   - [Strings and Characters](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/stringsandcharacters)
@@ -44,7 +41,6 @@
 
 #### Week 4
 - 🌟 Featuring: [Tarek Sabry](https://www.linkedin.com/in/tarek-sabry-846514147)
-- 🎖️ Star of the week: N/A
 - 🎯 Question of the week: Mohamed Nagih - Swift Copy-on-Write
 - 📮 Session: [YouTube](https://youtube.com/live/hlCjqN6sLFQ)
 - Next week's reading list:
@@ -64,7 +60,6 @@
 #### Week 5
 - 🌟 Featuring: [Karim Ebrahem](https://www.linkedin.com/in/karimebrahem)
 - 🎖️ Star of the week: [Doaa Jayyab](https://github.com/djayyab) - [Esraa Khaled](https://github.com/esraakhaled)
-- 🎯 Question of the week: N/A
 - 📮 Session: [YouTube](https://youtube.com/live/E032uTILkh8)
 - Next week's reading list:
   - [Structures and Classes](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/classesandstructures)
@@ -108,8 +103,6 @@
 
 #### Week 7
 - Checkpoint ⛳️
-- 🎖️ Star of the week: N/A
-- 🎯 Question of the week: N/A
 - 📮 Session: [YouTube](https://youtube.com/live/FSDfHVm29-Q)
 - Next week's reading list:
   - N/A
@@ -129,8 +122,6 @@
 
 #### Week 8
 - 🌟 Featuring: [Mohamed Elnaggar](https://www.linkedin.com/in/moelnaggar14)
-- 🎖️ Star of the week: N/A
-- 🎯 Question of the week: N/A
 - 📮 Session: [YouTube](https://youtube.com/live/QatrIlW9N5o)
 - Next week's reading list:
   - [Error Handling](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/errorhandling)
@@ -149,8 +140,6 @@
 
 #### Week 9
 - 🌟 Featuring: [Marko Nazmy](https://www.linkedin.com/in/marko-nazmy-armya)
-- 🎖️ Star of the week: N/A
-- 🎯 Question of the week: N/A
 - 📮 Session: [YouTube](https://www.youtube.com/live/fL7Y4Y2s5b4)
 - Next week's reading list:
   - [Macros](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/macros)
@@ -174,8 +163,6 @@
   - [Weak vs Strong IBOutlets](https://forums.kodeco.com/t/weak-vs-strong-iboutlets/114950)
 
 #### Week 10
-- 🌟 Featuring: N/A
-- 🎖️ Star of the week: N/A
 - 🎯 Question of the week: [Omar Radwan](https://www.linkedin.com/in/omarradwan1) - What is the difference between `StateObject` & `ObservableObject`?
 - 📮 Session: [YouTube](https://www.youtube.com/watch?v=CzL_u8oGzCY)
 - Next week's reading list:
@@ -187,3 +174,15 @@
 - Additional Resources: 
   - [Identifiable](https://developer.apple.com/documentation/swift/identifiable)
   - [UIHostingController](https://developer.apple.com/documentation/swiftui/uihostingcontroller)
+
+#### Week 11
+- 📮 Session: [YouTube](https://www.youtube.com/live/FQDIXD2BH0E)
+- Additional Resources: 
+  - [Pull Request](https://github.com/motoon-eg/healthy/pull/105)
+  - [What Is Core Data](https://cocoacasts.com/what-is-core-data-in-swift)
+  - [An Introduction to Core Data](https://betterprogramming.pub/a-light-intro-to-core-data-part-un-e344f9d1528)
+  - [Building compile-time type-checked NSPredicate using KeyPath and operators in Swift](https://medium.com/@redhotbits/building-nspredicate-with-swift-keypaths-and-operators-5ff569db304f)
+  - [Apple Doc - NSSortDescriptor](https://developer.apple.com/documentation/foundation/nssortdescriptor)
+  - [Apple Doc - Migrating your data model automatically](https://developer.apple.com/documentation/coredata/migrating_your_data_model_automatically)
+  - [Apple Doc - CoreData](https://developer.apple.com/documentation/coredata?changes=latest_minor)
+  - [Staged migrations](https://developer.apple.com/documentation/coredata/staged_migrations?changes=latest_minor)
